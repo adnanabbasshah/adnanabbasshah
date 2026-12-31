@@ -6,7 +6,7 @@ PhD student at the University of Bari Aldo Moro, Italy, and GIS consultant. I st
 
 | Published papers | Under review | Films from satellite data | Projects for clients |
 |:---:|:---:|:---:|:---:|
-| 5 | 2 | 9 | 30+ in 8 countries |
+| 7 | 1 | 9 | 30+ in 8 countries |
 
 ## Recent films
 
@@ -20,8 +20,12 @@ PhD student at the University of Bari Aldo Moro, Italy, and GIS consultant. I st
 
 ## Where to look
 
-- [visualizations](https://github.com/adnanabbasshah/visualizations): films and maps, with the steps, the data and the limits
-- [geospatial-resources](https://github.com/adnanabbasshah/geospatial-resources): 67 useful repositories on GIS, remote sensing and GeoAI, with a short note on each
-- [Research site](https://adnanabbasshah.github.io): papers, CV and projects
+| | |
+|:---|:---|
+| **Films and maps** | [visualizations](https://github.com/adnanabbasshah/visualizations): how each one was made, the data and the limits |
+| **Papers** | [Publications](https://github.com/adnanabbasshah/Publications) and the [research site](https://adnanabbasshah.github.io) |
+| **Free tools** | [landcover-downloader](https://github.com/adnanabbasshah/landcover-downloader): 10 m land cover for any district<br>[PanelMaker](https://github.com/adnanabbasshah/PanelMaker): join pictures into one figure |
+| **Code to learn from** | [Bivariate climate map](https://github.com/adnanabbasshah/pakistan-bivariate-climate-map) · [Wind animation](https://github.com/adnanabbasshah/pakistan-wind-animation) · [Land surface temperature](https://github.com/adnanabbasshah/jhang-land-surface-temperature) · [Mangrove map](https://github.com/adnanabbasshah/karachi-mangrove-map) · [Earth Engine notebooks](https://github.com/adnanabbasshah/earth-engine-notebooks) |
+| **Links worth keeping** | [geospatial-resources](https://github.com/adnanabbasshah/geospatial-resources): 67 repositories on GIS, remote sensing and GeoAI |
 
 **Tools:** Google Earth Engine, Python, R, QGIS, ArcGIS, Blender
