@@ -1,5 +1,3 @@
-# Adnan Abbas Shah
-
 [![Naples, the Shispare glacier in Hunza, the flight of the cranes and the River Po, from my films](images/films.webp)](https://github.com/adnanabbasshah/visualizations)
 
 PhD student at the University of Bari Aldo Moro, Italy, and GIS consultant. I study drought, heat, floods and land cover change in South Asia, and I turn open satellite data into short films.
