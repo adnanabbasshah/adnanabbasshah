@@ -18,6 +18,26 @@ PhD student at the University of Bari Aldo Moro, Italy, and GIS consultant. I st
 
 [See all films and how they were made](https://github.com/adnanabbasshah/visualizations)
 
+## Web applications
+
+Free tools built on Google Earth Engine. They open in the browser, with nothing to install.
+
+[![Choosing the September 2014 flood in the Jhang flood dashboard, and the water running down the map](images/apps/jhang-flood.webp)](https://syedadnanshahn.users.earthengine.app/view/geoflood-ml-dashboard)
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/geoflood-ml-dashboard"><img src="images/apps/dashboard.webp" alt="Jhang flood dashboard"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/geoflood-ml-dashboard">Jhang flood dashboard</a></b><br>Past floods over a map of where the model expects them</td>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/flood-susceptibility-jhang"><img src="images/apps/flood.webp" alt="Flood susceptibility, Jhang"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/flood-susceptibility-jhang">Flood susceptibility, Jhang</a></b><br>Land and people in each flood class</td>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app"><img src="images/apps/landcover.webp" alt="Land cover explorer"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app">Land cover explorer</a></b><br>Any district of the world, two years side by side</td>
+</tr><tr>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/agricultural-suitability-in-desert"><img src="images/apps/thal.webp" alt="Farming in the Thal desert"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/agricultural-suitability-in-desert">Farming in the Thal desert</a></b><br>Where the desert in Jhang is fit for crops</td>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/ndvi-analysis-and-download"><img src="images/apps/vegetation.webp" alt="Vegetation through time"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/ndvi-analysis-and-download">Vegetation through time</a></b><br>How green a place is, every 16 days since 2001</td>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/monthly-rainfall-downloader"><img src="images/apps/rainfall.webp" alt="Monthly rainfall"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/monthly-rainfall-downloader">Monthly rainfall</a></b><br>Rain for every month since 1981</td>
+</tr><tr>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/dem-analysis"><img src="images/apps/terrain.webp" alt="Terrain explorer"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/dem-analysis">Terrain explorer</a></b><br>Elevation, slope, aspect, hillshade and curvature</td>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/geoboundaries-downloader"><img src="images/apps/boundary.webp" alt="Boundary downloader"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/geoboundaries-downloader">Boundary downloader</a></b><br>Countries, regions and districts in four formats</td>
+<td width="33%" valign="top"><a href="https://syedadnanshahn.users.earthengine.app/view/landsat-giff-maker-app"><img src="images/apps/gif.webp" alt="Landsat GIF maker"></a><br><b><a href="https://syedadnanshahn.users.earthengine.app/view/landsat-giff-maker-app">Landsat GIF maker</a></b><br>By Justin Braaten (eMapR), Apache 2.0. I host a copy</td>
+</tr></table>
+
 ## Where to look
 
 | | |
